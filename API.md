@@ -137,7 +137,64 @@ Body: `{
 }`
 
 Returns on success: `HttpStatusCode 200, Body: {
+}`
 
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+
+## EntryServlet
+
+
+Methode: `GET`
+
+Url: `/api/entry` 
+
+Body: `{
+   'eventId': ID des Events, welches dem Posten zugewiesen ist (optional)
+   'entryId': ID des Entries,
+   'dateRange': {
+       'minDate': Startdatum 
+       'maxDate': Enddatum
+   }
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   'entries': Array mit allen Entry-Objekten, die auf die searchTerms matchen
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+Methode: `POST`
+
+Url: `/api/entry` 
+
+Body: `{
+   'entry': Entry-Objekt (JSON)
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   'id': Die ID des neu angelegten oder geupdateten Entry-Objektes
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+
+Methode: `DELETE`
+
+Url: `/api/entry` 
+
+Body: `{
+   'id': Die ID des zu löschenden Entries
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
 }`
 
 Returns on failure: `HttpStatusCode 404, Body: {
