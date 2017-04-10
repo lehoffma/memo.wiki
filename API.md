@@ -1,0 +1,144 @@
+## LoginServlet
+
+Methode: `POST`
+
+Url: `/api/login` 
+
+Body: `{
+   'email': <email>
+   'password': <password>
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   'id': UserID als int,
+   'auth_token': Json Web Token/was auch immer wir am Ende benutzen
+}`
+
+Returns on failure: `HttpStatusCode 403, Body: {
+   'id': null
+}`
+
+
+***
+
+Methode: `POST`
+
+Url: `/api/logout` 
+
+Body: `{
+   'auth_token': Json Web Token/was auch immer wir am Ende benutzen
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+## EventServlet
+
+Methode: `GET`
+
+Url: `/api/event` 
+
+Body: `{
+   'id': event-ID (optional)
+   'searchTerm': Sucheingabe (optional, default='')
+   'type': Merch/Tour/Party enum (optional, default=ALL)
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   'events': Array mit allen Events, die auf den searchTerm matchen 
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+
+***
+
+
+Methode: `POST`
+
+Url: `/api/event` 
+
+Body: `{
+   'event': Event-Objekt als JSON
+}`
+
+Returns on success: `HttpStatusCode 201, Body: {
+   'id': Die ID des neu angelegten oder geupdateten Event-Objekts
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+Methode: `DELETE`
+
+Url: `/api/event` 
+
+Body: `{
+   'id': Die ID des Event-Objekts
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+## UserServlet
+
+Methode: `GET`
+
+Url: `/api/user` 
+
+Body: `{
+   'id': user-ID (optional)
+   'searchTerm': Sucheingabe (optional, default='')
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   'users': Array mit allen Usern, die auf den searchTerm matchen 
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+Methode: `POST`
+
+Url: `/api/user` 
+
+Body: `{
+   'user': User-Objekt (JSON)
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   'id': Die ID des neu angelegten oder geupdateten Users
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+Methode: `DELETE`
+
+Url: `/api/user` 
+
+Body: `{
+   'id': Die ID des zu löschenden Users
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
