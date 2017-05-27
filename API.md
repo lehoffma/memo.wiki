@@ -109,6 +109,7 @@ Returns on success: `HttpStatusCode 200, Body: {
 
 Returns on failure: `HttpStatusCode 400, Body: {Bad ID Value
 }`
+
 Returns on failure: `HttpStatusCode 404, Body: {Not Found
 }`
 
@@ -128,6 +129,7 @@ Returns on success: `HttpStatusCode 201, Body: {
 
 Returns on failure: `HttpStatusCode 400, Body: {Email must not be empty
 }`
+
 Returns on failure: `HttpStatusCode 400, Body: {Email already taken
 }`
 
@@ -148,6 +150,7 @@ Returns on success: `HttpStatusCode 200, Body: {
 
 Returns on failure: `HttpStatusCode 400, Body: {Bad Data
 }`
+
 Returns on failure: `HttpStatusCode 404, Body: {Not Found
 }`
 
@@ -167,6 +170,7 @@ Returns on success: `HttpStatusCode 200, Body: {
 
 Returns on failure: `HttpStatusCode 400, Body: {Bad ID Value
 }`
+
 Returns on failure: `HttpStatusCode 404, Body: {Not Found
 }`
 
