@@ -97,16 +97,19 @@ Methode: `GET`
 
 Url: `/api/user` 
 
-Body: `{
+Params
    'id': user-ID (optional)
    'searchTerm': Sucheingabe (optional, default='')
-}`
+
 
 Returns on success: `HttpStatusCode 200, Body: {
    'users': Array mit allen Usern, die auf den searchTerm matchen 
 }`
 
-Returns on failure: `HttpStatusCode 404, Body: {
+
+Returns on failure: `HttpStatusCode 400, Body: {Bad ID Value
+}`
+Returns on failure: `HttpStatusCode 404, Body: {Not Found
 }`
 
 ***
@@ -119,11 +122,33 @@ Body: `{
    'user': User-Objekt (JSON)
 }`
 
-Returns on success: `HttpStatusCode 200, Body: {
-   'id': Die ID des neu angelegten oder geupdateten Users
+Returns on success: `HttpStatusCode 201, Body: {
+   'id': Die ID des neu angelegten Users
 }`
 
-Returns on failure: `HttpStatusCode 404, Body: {
+Returns on failure: `HttpStatusCode 400, Body: {Email must not be empty
+}`
+Returns on failure: `HttpStatusCode 400, Body: {Email already taken
+}`
+
+
+***
+
+Methode: `PUT`
+
+Url: `/api/user` 
+
+Body: `{
+   'user': User-Objekt (JSON)
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   'id': Die ID des geupdateten Users
+}`
+
+Returns on failure: `HttpStatusCode 400, Body: {Bad Data
+}`
+Returns on failure: `HttpStatusCode 404, Body: {Not Found
 }`
 
 ***
@@ -132,14 +157,17 @@ Methode: `DELETE`
 
 Url: `/api/user` 
 
-Body: `{
+Params: `{
    'id': Die ID des zu löschenden Users
 }`
 
 Returns on success: `HttpStatusCode 200, Body: {
 }`
 
-Returns on failure: `HttpStatusCode 404, Body: {
+
+Returns on failure: `HttpStatusCode 400, Body: {Bad ID Value
+}`
+Returns on failure: `HttpStatusCode 404, Body: {Not Found
 }`
 
 
