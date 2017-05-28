@@ -77,7 +77,7 @@ Returns on failure: `HttpStatusCode 404, Body: {
 
 example body:
 
-{
+	{
 	  "event": {
 	    "id": 0,
 	    "title": "Polo-Shirt",
@@ -249,12 +249,12 @@ example body:
 	          "min": 94,
 	          "max": 97
 	        
-	      }],
+	    	}],
 	      "S": [{
 	          "name": "Brustumfang",
 	          "min": 78,
 	          "max": 81
-	      },{
+	    	},{
 	          "name": "Tailenumfang",
 	          "min": 82,
 	          "max": 85
@@ -271,12 +271,12 @@ example body:
 	          "min": 94,
 	          "max": 97
 	        
-	      }],
+	    	}],
 	      "M": [{
 	          "name": "Brustumfang",
 	          "min": 78,
 	          "max": 81
-	      },{
+	    	},{
 	          "name": "Tailenumfang",
 	          "min": 82,
 	          "max": 85
@@ -293,73 +293,73 @@ example body:
 	          "min": 94,
 	          "max": 97
 	        
-	      }],
-	      "L": {
-	        "Brustumfang": {
+	    	}],
+	      "L": [{
+	          "name": "Brustumfang",
 	          "min": 78,
 	          "max": 81
-	        },
-	        "Tailenumfang": {
+	    	},{
+	          "name": "Tailenumfang",
 	          "min": 82,
 	          "max": 85
-	        },
-	        "Hüftumfang": {
+	        },{
+	          "name": "Hüftumfang",
 	          "min": 86,
 	          "max": 89
-	        },
-	        "Modelllänge": {
+	        },{
+	          "name": "Modelllänge",
 	          "min": 90,
 	          "max": 93
-	        },
-	        "Schulterbreite": {
+	        },{
+	          "name": "Schulterbreite",
 	          "min": 94,
 	          "max": 97
-	        }
-	      },
-	      "XL": {
-	        "Brustumfang": {
+	        
+	    	}],
+	      "XL": [{
+	          "name": "Brustumfang",
 	          "min": 78,
 	          "max": 81
-	        },
-	        "Tailenumfang": {
+	    	},{
+	          "name": "Tailenumfang",
 	          "min": 82,
 	          "max": 85
-	        },
-	        "Hüftumfang": {
+	        },{
+	          "name": "Hüftumfang",
 	          "min": 86,
 	          "max": 89
-	        },
-	        "Modelllänge": {
+	        },{
+	          "name": "Modelllänge",
 	          "min": 90,
 	          "max": 93
-	        },
-	        "Schulterbreite": {
+	        },{
+	          "name": "Schulterbreite",
 	          "min": 94,
 	          "max": 97
-	        }
-	      },
-	      "XXL": {
-	        "Brustumfang": {
+	        
+	    	}],
+	      "XXL": [{
+	          "name": "Brustumfang",
 	          "min": 78,
 	          "max": 81
-	        },
-	        "Tailenumfang": {
+	    	},{
+	          "name": "Tailenumfang",
 	          "min": 82,
 	          "max": 85
-	        },
-	        "Hüftumfang": {
+	        },{
+	          "name": "Hüftumfang",
 	          "min": 86,
 	          "max": 89
-	        },
-	        "Modelllänge": {
+	        },{
+	          "name": "Modelllänge",
 	          "min": 90,
 	          "max": 93
-	        },
-	        "Schulterbreite": {
+	        },{
+	          "name": "Schulterbreite",
 	          "min": 94,
 	          "max": 97
-	        }
-	      }
+	        
+	    	}]
 	    },
 	    "meetingPoint": 0,
 	    "sizes": [
