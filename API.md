@@ -69,7 +69,7 @@ Body: `{
 }`
 
 Returns on success: `HttpStatusCode 201, Body: {
-   'id': Die ID des neu angelegten oder geupdateten Event-Objekts
+   'id': Die ID des neu angelegten Event-Objekts
 }`
 
 Returns on failure: `HttpStatusCode 404, Body: {
@@ -419,6 +419,25 @@ example body (merch):
 	    ]
 	  }
 	}
+
+***
+
+
+Methode: `PUT`
+
+Url: `/api/event` 
+
+Body: `{
+   'event': Event-Objekt als JSON
+}`
+
+Returns on success: `HttpStatusCode 201, Body: {
+   'id': Die ID des geupdateten Event-Objekts
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {Not Found
+}`
+
 
 ***
 
