@@ -134,6 +134,7 @@ Returns on failure: `HttpStatusCode 400, Body: {Email already taken
 }`
 
 Example body:
+
     {
 	  "user": {
 	    "id": 0,
