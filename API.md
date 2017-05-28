@@ -75,6 +75,304 @@ Returns on success: `HttpStatusCode 201, Body: {
 Returns on failure: `HttpStatusCode 404, Body: {
 }`
 
+example body:
+
+{
+	  "event": {
+	    "id": 0,
+	    "title": "Polo-Shirt",
+	    "date": 1483225200000,
+	    "description": "Cooles Polo-Shirt für den echten Fan!",
+	    "expectedRole": "Mitglied",
+	    "route": [-1,-1],
+	    "imagePath": "https://placekitten.com/505/1000",
+	    "capacity": 20,
+	    "priceMember": 19,
+	    "price": 19,
+	    "type": 3,
+	    "stock": [
+	      {
+	        "size": "XS",
+	        "color": {
+	          "name": "Weiss",
+	          "hex": "#ffffff"
+	        },
+	        "amount": 2
+	      },
+	      {
+	        "size": "S",
+	        "color": {
+	          "name": "Weiss",
+	          "hex": "#ffffff"
+	        },
+	        "amount": 1
+	      },
+	      {
+	        "size": "M",
+	        "color": {
+	          "name": "Weiss",
+	          "hex": "#ffffff"
+	        },
+	        "amount": 5
+	      },
+	      {
+	        "size": "L",
+	        "color": {
+	          "name": "Weiss",
+	          "hex": "#ffffff"
+	        },
+	        "amount": 2
+	      },
+	      {
+	        "size": "XL",
+	        "color": {
+	          "name": "Weiss",
+	          "hex": "#ffffff"
+	        },
+	        "amount": 4
+	      },
+	      {
+	        "size": "XS",
+	        "color": {
+	          "name": "Grün",
+	          "hex": "#00ff00"
+	        },
+	        "amount": 2
+	      },
+	      {
+	        "size": "S",
+	        "color": {
+	          "name": "Grün",
+	          "hex": "#00ff00"
+	        },
+	        "amount": 1
+	      },
+	      {
+	        "size": "M",
+	        "color": {
+	          "name": "Grün",
+	          "hex": "#00ff00"
+	        },
+	        "amount": 5
+	      },
+	      {
+	        "size": "L",
+	        "color": {
+	          "name": "Grün",
+	          "hex": "#00ff00"
+	        },
+	        "amount": 2
+	      },
+	      {
+	        "size": "XL",
+	        "color": {
+	          "name": "Grün",
+	          "hex": "#00ff00"
+	        },
+	        "amount": 4
+	      },
+	      {
+	        "size": "XS",
+	        "color": {
+	          "name": "Blau",
+	          "hex": "#0000ff"
+	        },
+	        "amount": 2
+	      },
+	      {
+	        "size": "S",
+	        "color": {
+	          "name": "Blau",
+	          "hex": "#0000ff"
+	        },
+	        "amount": 1
+	      },
+	      {
+	        "size": "M",
+	        "color": {
+	          "name": "Blau",
+	          "hex": "#0000ff"
+	        },
+	        "amount": 5
+	      },
+	      {
+	        "size": "L",
+	        "color": {
+	          "name": "Blau",
+	          "hex": "#0000ff"
+	        },
+	        "amount": 2
+	      },
+	      {
+	        "size": "XL",
+	        "color": {
+	          "name": "Blau",
+	          "hex": "#0000ff"
+	        },
+	        "amount": 4
+	      }
+	    ],
+	    "colors": [
+	      {
+	        "name": "Weiss",
+	        "hex": "#ffffff"
+	      },
+	      {
+	        "name": "Grün",
+	        "hex": "#00ff00"
+	      },
+	      {
+	        "name": "Blau",
+	        "hex": "#0000ff"
+	      }
+	    ],
+	    "material": "Baumwolle",
+	    "_sizeTable": {
+	      "XS": [{
+	          "name": "Brustumfang",
+	          "min": 78,
+	          "max": 81
+	      },{
+	          "name": "Tailenumfang",
+	          "min": 82,
+	          "max": 85
+	        },{
+	          "name": "Hüftumfang",
+	          "min": 86,
+	          "max": 89
+	        },{
+	          "name": "Modelllänge",
+	          "min": 90,
+	          "max": 93
+	        },{
+	          "name": "Schulterbreite",
+	          "min": 94,
+	          "max": 97
+	        
+	      }],
+	      "S": [{
+	          "name": "Brustumfang",
+	          "min": 78,
+	          "max": 81
+	      },{
+	          "name": "Tailenumfang",
+	          "min": 82,
+	          "max": 85
+	        },{
+	          "name": "Hüftumfang",
+	          "min": 86,
+	          "max": 89
+	        },{
+	          "name": "Modelllänge",
+	          "min": 90,
+	          "max": 93
+	        },{
+	          "name": "Schulterbreite",
+	          "min": 94,
+	          "max": 97
+	        
+	      }],
+	      "M": [{
+	          "name": "Brustumfang",
+	          "min": 78,
+	          "max": 81
+	      },{
+	          "name": "Tailenumfang",
+	          "min": 82,
+	          "max": 85
+	        },{
+	          "name": "Hüftumfang",
+	          "min": 86,
+	          "max": 89
+	        },{
+	          "name": "Modelllänge",
+	          "min": 90,
+	          "max": 93
+	        },{
+	          "name": "Schulterbreite",
+	          "min": 94,
+	          "max": 97
+	        
+	      }],
+	      "L": {
+	        "Brustumfang": {
+	          "min": 78,
+	          "max": 81
+	        },
+	        "Tailenumfang": {
+	          "min": 82,
+	          "max": 85
+	        },
+	        "Hüftumfang": {
+	          "min": 86,
+	          "max": 89
+	        },
+	        "Modelllänge": {
+	          "min": 90,
+	          "max": 93
+	        },
+	        "Schulterbreite": {
+	          "min": 94,
+	          "max": 97
+	        }
+	      },
+	      "XL": {
+	        "Brustumfang": {
+	          "min": 78,
+	          "max": 81
+	        },
+	        "Tailenumfang": {
+	          "min": 82,
+	          "max": 85
+	        },
+	        "Hüftumfang": {
+	          "min": 86,
+	          "max": 89
+	        },
+	        "Modelllänge": {
+	          "min": 90,
+	          "max": 93
+	        },
+	        "Schulterbreite": {
+	          "min": 94,
+	          "max": 97
+	        }
+	      },
+	      "XXL": {
+	        "Brustumfang": {
+	          "min": 78,
+	          "max": 81
+	        },
+	        "Tailenumfang": {
+	          "min": 82,
+	          "max": 85
+	        },
+	        "Hüftumfang": {
+	          "min": 86,
+	          "max": 89
+	        },
+	        "Modelllänge": {
+	          "min": 90,
+	          "max": 93
+	        },
+	        "Schulterbreite": {
+	          "min": 94,
+	          "max": 97
+	        }
+	      }
+	    },
+	    "meetingPoint": 0,
+	    "sizes": [
+	      "XS",
+	      "S",
+	      "M",
+	      "L",
+	      "XL",
+	      "XXL"
+	    ]
+	  }
+	}
+
 ***
 
 Methode: `DELETE`
