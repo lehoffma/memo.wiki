@@ -33,8 +33,8 @@ Außerdem verschiedene Bereiche in denen ein User Permissions erhalten kann:
         private Permission stock;    // Zugriff auf den Stock
         private Permission account;  // Zugriff auf allgemeine Einstellungen wie Bezahlmethoden oder Standardaufschlag für Nichtmitglieder
 
-Die Rechte werden standardmäßig induziert durch die Clubrolle, können aber verändert werden (mit genug rechten in account)
-Die induzierten Rollen werden als Tabelle nachgeliefert.
+Die Rechte werden standardmäßig induziert durch die Clubrolle, können aber verändert werden (mit genug rechten in account).
+Die Induzierten Rollen können hier nachgelesen werden: https://drive.google.com/open?id=1KFzRoxtlFcRI3le5xql8e8RahZ23VJH81c4frPV0UmE
 
 
 Außerdem sollen Objekte User speichern, die besondere Rechte haben. Hiermit können Rechte nur angehoben aber nicht entzogen werden. Es gilt `permission = max(Event.permission,User.permission)`
