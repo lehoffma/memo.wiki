@@ -75,7 +75,54 @@ Returns on success: `HttpStatusCode 201, Body: {
 Returns on failure: `HttpStatusCode 404, Body: {
 }`
 
-example body:
+example body (tour & party):
+
+    {
+	  "event": {
+	    "id": 0,
+	    "title": "BER",
+	    "date": 1470096000000,
+	    "description": "ushfgifg",
+	    "expectedReadRole": 1,
+	    "expectedCheckInRole": 1,
+	    "expectedWriteRole": 5,
+	    "route": [ 0, 1 ],
+	    "imagePath": "https://placekitten.com/504/505",
+	    "capacity": 50,
+	    "priceMember": 10,
+	    "price": 10,
+	    "vehicle": "Bus",
+	    "miles": 300,
+	    "emptySeats": 46,
+	    "participants": [
+	      {
+	        "id": 0,
+	        "isDriver": true,
+	        "hasPaid": false
+	      },
+	      {
+	        "id": 1,
+	        "isDriver": true,
+	        "hasPaid": false
+	      },
+	      {
+	        "id": 2,
+	        "isDriver": true,
+	        "hasPaid": false
+	      },
+	      {
+	        "id": 3,
+	        "isDriver": true,
+	        "hasPaid": false
+	      }
+	    ],
+	    "meetingPoint": 0,
+	    "destination": 1,
+	    "type" : 1
+	  }
+	}
+
+example body (merch):
 
 	{
 	  "event": {
