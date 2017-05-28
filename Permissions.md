@@ -31,9 +31,9 @@ Außerdem verschiedene Bereiche in denen ein User Permissions erhalten kann:
         private Permission merch;    // Zugriff auf Merchandise Objekte
         private Permission tour;     // Zugriff auf Tour Objekte
         private Permission stock;    // Zugriff auf den Stock
-        private Permission account;  // Zugriff auf allgemeine Einstellungen wie Bezahlmethoden oder Standardaufschlag für Nichtmitglieder
+        private Permission settings;  // Zugriff auf allgemeine Einstellungen wie Bezahlmethoden oder Standardaufschlag für Nichtmitglieder
 
-Die Rechte werden standardmäßig induziert durch die Clubrolle, können aber verändert werden (mit genug rechten in account).
+Die Rechte werden standardmäßig induziert durch die Clubrolle, können aber verändert werden (mit genug rechten in settings).
 Die Induzierten Rollen können hier nachgelesen werden: https://drive.google.com/open?id=1KFzRoxtlFcRI3le5xql8e8RahZ23VJH81c4frPV0UmE
 
 
