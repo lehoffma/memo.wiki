@@ -37,4 +37,4 @@ Die Rechte werden standardmäßig induziert durch die Clubrolle, können aber ve
 Die induzierten Rollen werden als Tabelle nachgeliefert.
 
 
-Außerdem sollen Objekte User speichern, die besondere Rechte haben. Hiermit können Rechte nur angehoben aber nicht entzogen werden. Es gilt 'permission = max(Event.permission,User.permission)'
+Außerdem sollen Objekte User speichern, die besondere Rechte haben. Hiermit können Rechte nur angehoben aber nicht entzogen werden. Es gilt `permission = max(Event.permission,User.permission)`
