@@ -133,41 +133,42 @@ Returns on failure: `HttpStatusCode 400, Body: {Email must not be empty
 Returns on failure: `HttpStatusCode 400, Body: {Email already taken
 }`
 
-{
-  "user": {
-    "id": 0,
-    "firstName": "Nils",
-    "surname": "Pöcking",
-    "gender": "male",
-    "birthDate": 776642400000,
-    "telephone": "+(49) 176 / 84 80 62 85",
-    "clubRole": "4",
-    "joinDate": 1407794400000,
-    "addresses": [
-      0,
-      1
-    ],
-    "permissions": {
-      "funds": 2,
-      "party": 2,
-      "user": 2,
-      "merch": 2,
-      "tour": 2,
-      "stock": 2,
-      "account": 3
-    },
-    "miles": 1337,
-    "email": "nils.poecing@hofgmagil.de",
-    "passwordHash": "tohuuihgrohujt0uiwe89jg7",
-    "isWoelfeClubMember": false,
-    "hasSeasonTicket": false,
-    "isStudent": true,
-    "hasDebitAuth": true,
-    "imagePath": "https://placekitten.com/504/504"
-  },
-  "profilePicture": null,
-  "paymentInfo": null
-}
+Example body:
+    {
+	  "user": {
+	    "id": 0,
+	    "firstName": "Nils",
+	    "surname": "Pöcking",
+	    "gender": "male",
+	    "birthDate": 776642400000,
+	    "telephone": "+(49) 176 / 84 80 62 85",
+	    "clubRole": "4",
+	    "joinDate": 1407794400000,
+	    "addresses": [
+	      0,
+	      1
+	    ],
+	    "permissions": {
+	      "funds": 2,
+	      "party": 2,
+	      "user": 2,
+	      "merch": 2,
+	      "tour": 2,
+	      "stock": 2,
+	      "account": 3
+	    },
+	    "miles": 1337,
+	    "email": "nils.poecing@hofgmagil.de",
+	    "passwordHash": "tohuuihgrohujt0uiwe89jg7",
+	    "isWoelfeClubMember": false,
+	    "hasSeasonTicket": false,
+	    "isStudent": true,
+	    "hasDebitAuth": true,
+	    "imagePath": "https://placekitten.com/504/504"
+	  },
+	  "profilePicture": null,
+	  "paymentInfo": null
+	}
 
 ***
 
