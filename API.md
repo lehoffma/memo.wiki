@@ -491,7 +491,7 @@ Returns on success: `HttpStatusCode 201, Body: {
    'id': Die ID des neu angelegten Users
 }`
 
-Returns on failure: `HttpStatusCode 400, Body: {Email must not be empty
+Returns on failure: `HttpStatusCode 400, Body: {Email must not be empty **(aber es gibt doch wohl noch andere fehler als das?)**
 }`
 
 Returns on failure: `HttpStatusCode 400, Body: {Email already taken
@@ -633,3 +633,63 @@ Returns on success: `HttpStatusCode 200, Body: {
 
 Returns on failure: `HttpStatusCode 404, Body: {
 }`
+
+
+## ParticipantsServlet
+
+
+Methode: `GET`
+
+Url: `/api/participants` 
+
+Body: `{
+   'eventId': ID des Events, dem die Participant-Liste zugewiesen ist
+   'eventType': Merch/Tour/Party enum
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   'participants': Array mit allen Participant-Objekten, die auf die übergebenen parameter matchen
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+Methode: `POST`
+
+Url: `/api/participants` 
+
+Body: `{
+   'eventId': ID des Events, dem das Participant Objekt zugewiesen wird
+   'eventType': Merch/Tour/Party enum,
+   'participant': das Participant Object
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+
+Methode: `DELETE`
+
+Url: `/api/participants` 
+
+Body: `{
+   'eventId': ID des Events, dem das Participant Objekt zugewiesen wird
+   'eventType': Merch/Tour/Party enum,
+   'participantId': Die ID des zu löschenden Participants
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+
