@@ -585,15 +585,16 @@ Url: `/api/entry`
 
 Body: `{
    'eventId': ID des Events, welches dem Posten zugewiesen ist (optional)
-   'entryId': ID des Entries,
+   'eventType': Merch/Tour/Party enum (optional)
+   'entryId': ID des Entries (optional)
    'dateRange': {
        'minDate': Startdatum 
        'maxDate': Enddatum
-   }
+   } (optional)
 }`
 
 Returns on success: `HttpStatusCode 200, Body: {
-   'entries': Array mit allen Entry-Objekten, die auf die searchTerms matchen
+   'entries': Array mit allen Entry-Objekten, die auf die übergebenen parameter matchen
 }`
 
 Returns on failure: `HttpStatusCode 404, Body: {
@@ -606,7 +607,9 @@ Methode: `POST`
 Url: `/api/entry` 
 
 Body: `{
-   'entry': Entry-Objekt (JSON)
+   'entry': Entry-Objekt (JSON),
+   'eventId': ID des Events, dem das Entry Objekt zugewiesen wird
+   'eventType': Merch/Tour/Party enum
 }`
 
 Returns on success: `HttpStatusCode 200, Body: {
