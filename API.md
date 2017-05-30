@@ -587,10 +587,8 @@ Body: `{
    'eventId': ID des Events, welches dem Posten zugewiesen ist (optional)
    'eventType': Merch/Tour/Party enum (optional)
    'entryId': ID des Entries (optional)
-   'dateRange': {
-       'minDate': Startdatum 
-       'maxDate': Enddatum
-   } (optional)
+   'minDate': Startdatum (optional)
+   'maxDate': Enddatum (optional)
 }`
 
 Returns on success: `HttpStatusCode 200, Body: {
