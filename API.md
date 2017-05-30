@@ -676,6 +676,27 @@ Returns on failure: `HttpStatusCode 404, Body: {
 ***
 
 
+Methode: `PUT`
+
+Url: `/api/participants` 
+
+Body: `{
+   'eventId': ID des Events, dem das Participant Objekt zugewiesen wird
+   'eventType': Merch/Tour/Party enum,
+   'participant': das Participant Object
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+
+
 Methode: `DELETE`
 
 Url: `/api/participants` 
