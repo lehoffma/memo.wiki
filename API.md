@@ -812,6 +812,7 @@ Url: `/api/stock`
 
 Params
    'id': Stock-ID (optional)
+   'eventID': Event-ID (optional)
    'searchTerm': Sucheingabe (optional, default='')
 
 
