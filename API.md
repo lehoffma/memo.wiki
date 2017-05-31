@@ -726,7 +726,7 @@ Params
 
 
 Returns on success: `HttpStatusCode 200, Body: {
-   'Adress': Array mit allen Usern, die auf den searchTerm matchen 
+   'Address': Array mit allen Usern, die auf den searchTerm matchen 
 }`
 
 
@@ -743,7 +743,7 @@ Methode: `POST`
 Url: `/api/address` 
 
 Body: `{
-   'Address': Adress-Objekt (JSON)
+   'Address': Address-Objekt (JSON)
 }`
 
 Returns on success: `HttpStatusCode 201, Body: {
@@ -769,7 +769,7 @@ Methode: `PUT`
 Url: `/api/address` 
 
 Body: `{
-   'Address': Adress-Objekt (JSON)
+   'Address': Address-Objekt (JSON)
 }`
 
 Returns on success: `HttpStatusCode 200, Body: {
