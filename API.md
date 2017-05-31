@@ -714,3 +714,74 @@ Returns on failure: `HttpStatusCode 404, Body: {
 }`
 
 
+## AdressServlet
+
+
+Methode: `GET`
+
+Url: `/api/adress` 
+
+Body: `{
+   'ID': ID der Adresse
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   'Adress': vollständiges Adressobjekt
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+Methode: `POST`
+
+Url: `/api/adress` 
+
+Body: `{
+   vollständiges Adressobjekt
+}`
+
+Returns on success: `HttpStatusCode 201, Body: {'ID': ID des erstellten Objekts 
+   
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+
+Methode: `PUT`
+
+Url: `/api/adress` 
+
+Body: `{
+   Adress Objekt mit ID
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {'ID': Id des geupdateten Objects
+   
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
+***
+
+
+
+Methode: `DELETE`
+
+Url: `/api/adress` 
+
+Body: `{
+   'Id': ID der Adresse
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {
+}`
+
