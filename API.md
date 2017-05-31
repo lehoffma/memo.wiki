@@ -714,74 +714,179 @@ Returns on failure: `HttpStatusCode 404, Body: {
 }`
 
 
-## AdressServlet
-
+## AddressServlet
 
 Methode: `GET`
 
-Url: `/api/adress` 
+Url: `/api/address` 
 
-Body: `{
-   'ID': ID der Adresse
-}`
+Params
+   'id': Address-ID (optional)
+   'searchTerm': Sucheingabe (optional, default='')
+
 
 Returns on success: `HttpStatusCode 200, Body: {
-   'Adress': vollständiges Adressobjekt
+   'Adress': Array mit allen Usern, die auf den searchTerm matchen 
 }`
 
-Returns on failure: `HttpStatusCode 404, Body: {
+
+Returns on failure: `HttpStatusCode 400, Body: {Bad ID Value
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {Not Found
 }`
 
 ***
 
 Methode: `POST`
 
-Url: `/api/adress` 
+Url: `/api/address` 
 
 Body: `{
-   vollständiges Adressobjekt
+   'Address': Adress-Objekt (JSON)
 }`
 
-Returns on success: `HttpStatusCode 201, Body: {'ID': ID des erstellten Objekts 
-   
+Returns on success: `HttpStatusCode 201, Body: {
+   'id': Die ID der neu angelegten Adresse
 }`
 
-Returns on failure: `HttpStatusCode 404, Body: {
+Returns on failure: `HttpStatusCode 400, Body: {Email must not be empty **(aber es gibt doch wohl noch andere fehler als das?)**
 }`
+
+Returns on failure: `HttpStatusCode 400, Body: {Email already taken
+}`
+
+Example body:
+
+    {
+	  
+	}
 
 ***
-
 
 Methode: `PUT`
 
-Url: `/api/adress` 
+Url: `/api/address` 
 
 Body: `{
-   Adress Objekt mit ID
+   'Address': Adress-Objekt (JSON)
 }`
 
-Returns on success: `HttpStatusCode 200, Body: {'ID': Id des geupdateten Objects
-   
+Returns on success: `HttpStatusCode 200, Body: {
+   'id': Die ID der geupdateten Adresse
 }`
 
-Returns on failure: `HttpStatusCode 404, Body: {
+Returns on failure: `HttpStatusCode 400, Body: {Bad Data
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {Not Found
 }`
 
 ***
 
-
-
 Methode: `DELETE`
 
-Url: `/api/adress` 
+Url: `/api/address` 
 
-Body: `{
-   'Id': ID der Adresse
+Params: `{
+   'id': Die ID der zu löschenden Adresse
 }`
 
 Returns on success: `HttpStatusCode 200, Body: {
 }`
 
-Returns on failure: `HttpStatusCode 404, Body: {
+
+Returns on failure: `HttpStatusCode 400, Body: {Bad ID Value
 }`
 
+Returns on failure: `HttpStatusCode 404, Body: {Not Found
+}`
+
+
+
+## StockServlet
+
+Methode: `GET`
+
+Url: `/api/stock` 
+
+Params
+   'id': Stock-ID (optional)
+   'searchTerm': Sucheingabe (optional, default='')
+
+
+Returns on success: `HttpStatusCode 200, Body: {
+   'stock': Array mit allem stock, das auf den searchTerm matcht 
+}`
+
+
+Returns on failure: `HttpStatusCode 400, Body: {Bad ID Value
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {Not Found
+}`
+
+***
+
+Methode: `POST`
+
+Url: `/api/stock` 
+
+Body: `{
+   'stock': stock-Objekt (JSON)
+}`
+
+Returns on success: `HttpStatusCode 201, Body: {
+   'id': Die ID des neu angelegten Stocks
+}`
+
+Returns on failure: `HttpStatusCode 400, Body: {Email must not be empty **(aber es gibt doch wohl noch andere fehler als das?)**
+}`
+
+Returns on failure: `HttpStatusCode 400, Body: {Email already taken
+}`
+
+Example body:
+
+    {
+    }
+
+***
+
+Methode: `PUT`
+
+Url: `/api/stock` 
+
+Body: `{
+   'stock': User-Objekt (JSON)
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+   'id': Die ID des geupdateten Stocks
+}`
+
+Returns on failure: `HttpStatusCode 400, Body: {Bad Data
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {Not Found
+}`
+
+***
+
+Methode: `DELETE`
+
+Url: `/api/stock` 
+
+Params: `{
+   'id': Die ID des zu löschenden Stocks
+}`
+
+Returns on success: `HttpStatusCode 200, Body: {
+}`
+
+
+Returns on failure: `HttpStatusCode 400, Body: {Bad ID Value
+}`
+
+Returns on failure: `HttpStatusCode 404, Body: {Not Found
+}`
